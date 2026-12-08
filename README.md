@@ -2,7 +2,7 @@
 
 Three option pricers that check each other, plus an automated test harness that runs on every push.
 
-![tests](https://github.com/YOUR-USERNAME/option-pricing-lab/actions/workflows/tests.yml/badge.svg)
+![tests](https://github.com/Manasikhanolkar/option-pricing-lab/actions/workflows/tests.yml/badge.svg)
 
 ## What is inside
 
